@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-12T02:29:58.700Z",
+  "gerado_em": "2026-12-13T01:11:35.492Z",
   "contadores": {
     "acao-gracas-depois-refeicoes-agimus-tibi-gratias": 1,
     "adoro-te-devote-devotamente-vos-adoro": 1,
@@ -46,7 +46,7 @@
     "novena-natividade-nossa-senhora": 12,
     "novena-nossa-senhora-aparecida": 3,
     "novena-nossa-senhora-dores": 11,
-    "novena-nossa-senhora-guadalupe": 1,
+    "novena-nossa-senhora-guadalupe": 2,
     "novena-nossa-senhora-lourdes": 9,
     "novena-nossa-senhora-rainha": 3,
     "novena-nossa-senhora-rosario": 6,
@@ -105,6 +105,7 @@
     "oracao-antes-trabalho-estudo-actiones-nostras": 20,
     "oracao-confissoes-santo-agostinho": 16,
     "oracao-diante-crucifixo-eis-me-aqui-bom-jesus": 1,
+    "oracao-espirito-santo-pelos-sete-dons": 1,
     "oracao-exorcismo-sao-bento-medalha": 1,
     "oracao-jesus-oracao-coracao": 2,
     "oracao-libertacao-pornografia-pela-intercessao-sao-carlo-acutis": 31,
@@ -126,7 +127,7 @@
     "oracao-suscipe-santo-inacio-loyola": 5,
     "oracao-totus-tuus-sao-luis-maria-montfort": 2,
     "oremus-pro-pontifice-oracao-pelo-papa": 1,
-    "pai-nosso": 33,
+    "pai-nosso": 34,
     "pange-lingua-gloriosi-canta-lingua": 1,
     "peitoral-sao-patricio-lorica-cristo-comigo": 18,
     "profundis-salmo-130-pelos-defuntos": 2,
@@ -143,12 +144,12 @@
     "terco-lagrimas-nossa-senhora": 1,
     "terco-sao-miguel-arcanjo-coroa-angelica": 1,
     "tota-pulchra-es-maria-toda-formosa-es-maria": 1,
-    "total": 1077,
+    "total": 1080,
     "ubi-caritas-et-amor-onde-ha-caridade": 1,
     "veni-creator-spiritus-vinde-espirito-criador": 1,
     "veni-sancte-spiritus-vinde-espirito-santo-sequencia-aurea": 2,
     "via-lucis-caminho-luz": 1,
-    "visits": 1331,
+    "visits": 1352,
     "vos-sao-jose-ad-te-beate-ioseph": 3
   }
 }
