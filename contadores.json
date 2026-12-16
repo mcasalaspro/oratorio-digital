@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-16T04:20:31.713Z",
+  "gerado_em": "2026-12-16T19:27:52.045Z",
   "contadores": {
     "acao-gracas-depois-refeicoes-agimus-tibi-gratias": 1,
     "adoro-te-devote-devotamente-vos-adoro": 1,
@@ -7,7 +7,8 @@
     "as-tres-ave-marias-devocao-pureza": 13,
     "ato-caridade": 1,
     "ato-comunhao-espiritual": 1,
-    "ato-contricao": 22,
+    "ato-contricao": 23,
+    "ato-esperanca": 1,
     "ato-fe": 2,
     "ato-reparacao-sagrado-coracao-iesu-dulcissime": 6,
     "ave-maria": 29,
@@ -40,7 +41,7 @@
     "liturgias": 0,
     "louvores-desagravo-bendito-seja-deus": 2,
     "novena-assuncao-nossa-senhora": 2,
-    "novena-epifania-senhor-reis-magos": 1,
+    "novena-epifania-senhor-reis-magos": 10,
     "novena-exaltacao-santa-cruz": 18,
     "novena-imaculada-conceicao": 1,
     "novena-n-sra-candeias-apresentacao-senhor": 7,
@@ -57,7 +58,7 @@
     "novena-santa-isabel-hungria": 31,
     "novena-santa-luzia-siracusa": 9,
     "novena-santa-margarida-maria-alacoque": 2,
-    "novena-santa-maria-madalena": 18,
+    "novena-santa-maria-madalena": 19,
     "novena-santa-monica": 2,
     "novena-santa-teresa-avila": 1,
     "novena-santa-teresinha-menino-jesus": 7,
@@ -145,12 +146,12 @@
     "terco-lagrimas-nossa-senhora": 1,
     "terco-sao-miguel-arcanjo-coroa-angelica": 1,
     "tota-pulchra-es-maria-toda-formosa-es-maria": 1,
-    "total": 1096,
+    "total": 1108,
     "ubi-caritas-et-amor-onde-ha-caridade": 1,
     "veni-creator-spiritus-vinde-espirito-criador": 2,
     "veni-sancte-spiritus-vinde-espirito-santo-sequencia-aurea": 2,
     "via-lucis-caminho-luz": 1,
-    "visits": 1389,
+    "visits": 1394,
     "vos-sao-jose-ad-te-beate-ioseph": 3
   }
 }
