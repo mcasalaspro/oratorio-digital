@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-29T17:17:10.947Z",
+  "gerado_em": "2026-12-30T17:01:11.955Z",
   "contadores": {
     "acao-gracas-depois-refeicoes-agimus-tibi-gratias": 1,
     "adoro-te-devote-devotamente-vos-adoro": 1,
@@ -42,7 +42,7 @@
     "liturgias": 0,
     "louvores-desagravo-bendito-seja-deus": 2,
     "novena-assuncao-nossa-senhora": 2,
-    "novena-epifania-senhor-reis-magos": 17,
+    "novena-epifania-senhor-reis-magos": 23,
     "novena-exaltacao-santa-cruz": 18,
     "novena-imaculada-conceicao": 1,
     "novena-n-sra-candeias-apresentacao-senhor": 10,
@@ -119,7 +119,7 @@
     "oracao-noite-completas-visita-esta-casa-senhor": 5,
     "oracao-noite-deitar": 9,
     "oracao-pela-generosidade-santo-inacio-loyola": 1,
-    "oracao-por-um-filho-falecido": 4,
+    "oracao-por-um-filho-falecido": 5,
     "oracao-santa-gertrudes-almas": 7,
     "oracao-santa-gertrudes-pelas-almas-purgatorio": 17,
     "oracao-sao-francisco-pela-paz-instrumento-vossa-paz": 3,
@@ -130,7 +130,7 @@
     "oracao-sao-tomas-aquino-ordenar-vida-concede-mihi": 3,
     "oracao-sao-tomas-morus-pela-serenidade": 1,
     "oracao-suscipe-santo-inacio-loyola": 5,
-    "oracao-totus-tuus-sao-luis-maria-montfort": 2,
+    "oracao-totus-tuus-sao-luis-maria-montfort": 3,
     "oremus-pro-pontifice-oracao-pelo-papa": 1,
     "pai-nosso": 35,
     "pange-lingua-gloriosi-canta-lingua": 1,
@@ -150,12 +150,12 @@
     "terco-lagrimas-nossa-senhora": 9,
     "terco-sao-miguel-arcanjo-coroa-angelica": 1,
     "tota-pulchra-es-maria-toda-formosa-es-maria": 1,
-    "total": 1213,
+    "total": 1221,
     "ubi-caritas-et-amor-onde-ha-caridade": 1,
     "veni-creator-spiritus-vinde-espirito-criador": 2,
     "veni-sancte-spiritus-vinde-espirito-santo-sequencia-aurea": 2,
     "via-lucis-caminho-luz": 4,
-    "visits": 1519,
+    "visits": 1532,
     "vos-sao-jose-ad-te-beate-ioseph": 3
   }
 }
